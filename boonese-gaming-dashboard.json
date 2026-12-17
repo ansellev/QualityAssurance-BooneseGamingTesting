@@ -5,8 +5,8 @@
     "name": "adbxg8k",
     "namespace": "default",
     "uid": "aab77b38-6443-4abb-a4f1-81f9c5bbb343",
-    "resourceVersion": "1797507191059018",
-    "generation": 7,
+    "resourceVersion": "1797508164481017",
+    "generation": 9,
     "creationTimestamp": "2026-12-16T12:30:23Z",
     "labels": {
       "grafana.app/deprecatedInternalID": "2975295994613760"
@@ -15,7 +15,7 @@
       "grafana.app/createdBy": "user:cg7g3hadhn5dsf",
       "grafana.app/saved-from-ui": "Grafana v13.4.0 (e360c799ed)",
       "grafana.app/updatedBy": "user:cg7g3hadhn5dsf",
-      "grafana.app/updatedTimestamp": "2026-12-17T11:33:11Z"
+      "grafana.app/updatedTimestamp": "2026-12-17T11:49:24Z"
     }
   },
   "spec": {
@@ -181,7 +181,7 @@
                       },
                       "spec": {
                         "editorMode": "code",
-                        "expr": "\r\nboonese_process_resident_memory_bytes / 1024 / 1024\r\n",
+                        "expr": "\r\nboonese_process_resident_memory_bytes / 1000000\r\n",
                         "legendFormat": "__auto",
                         "range": true
                       }
@@ -383,9 +383,9 @@
     "tags": [],
     "timeSettings": {
       "timezone": "browser",
-      "from": "now-6h",
+      "from": "now-15m",
       "to": "now",
-      "autoRefresh": "",
+      "autoRefresh": "5s",
       "autoRefreshIntervals": [
         "5s",
         "10s",
